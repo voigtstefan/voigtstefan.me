@@ -41,6 +41,10 @@ with Luis Gruber, [Gregor Kastner](https://www.aau.at/team/kastner-gregor/), and
 **[Market Responses to a VIX Shock](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6298780)** <br/>
 with [Albert J. Menkveld](https://albertjmenkveld.com/) and [Nikolaus Hautsch](https://homepage.univie.ac.at/nikolaus.hautsch/)
 
+::: abstract
+Implied variance (VIX) shocks can be caused by either a perceived higher expected future realized variance or an increase in the variance risk premium. We analyze thirty billion NASDAQ order book messages for equity and government-bond exchange-traded funds to delineate how the market responds to shocks in either of these two components. We find that investors actively sell equities and buy government bonds on largely unchanged liquidity in response to an elevated price of variance risk, e.g., due to heightened crash-risk probabilities. The response to an expected realized variance shock is active buying of equities on worse liquidity. This pattern is likely to be caused by an information shock.
+:::
+
 **tidyfinance: Transparent Factor Construction for Empirical Asset Pricing** <br/>
 with [Christoph Frey](https://sites.google.com/site/christophfrey/), [Christoph Scheuch](https://christophscheuch.github.io/), and [Patrick Weiss](https://sites.google.com/view/patrick-weiss) <br/>
 [*The R Journal*, resubmitted after minor revisions]{.note}
@@ -48,8 +52,12 @@ with [Christoph Frey](https://sites.google.com/site/christophfrey/), [Christoph 
 **[Read (between) the Lines](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5095265)** <br/>
 with Anastasija Tetereva, Christiaan van den Berg, Maarten Jansen, and Fabian Neefjes
 
-**The Construction Premium** <br/>
+**[The Construction Premium](https://informeddiscourse.com/paper/the-construction-premium-0k2zz7)** <br/>
 with [Christoph Scheuch](https://christophscheuch.github.io/)
+
+::: abstract
+Factors that sort on the same characteristic earn different alphas, depending on how they are constructed. Across 23,040 specifications of each of 170 characteristics, a Bayesian hierarchical model separates the alpha of a characteristic from the construction premium of each choice. Out of sample, the factors with the largest construction premium earn a CAPM alpha 3.5% per year higher than those with the smallest, with a Sharpe ratio of 1.56. The factors earn this construction premium in microcaps and through frequent trades. Trading costs absorb the premium from microcaps, and the premium from frequent trades when the characteristic changes fast.
+:::
 
 **The DeFi Dilemma** <br/>
 with [Aron Bodisz](https://www.vgsf.ac.at/students-graduates/students/aron-bodisz/) and [Nikolaus Hautsch](https://homepage.univie.ac.at/nikolaus.hautsch/)
